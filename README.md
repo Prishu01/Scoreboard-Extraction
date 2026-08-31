@@ -1,7 +1,7 @@
-# ScoreVision
+# Universal Scoreboard Extractor
 **AI-Powered Sports Scoreboard Extraction**
 
-ScoreVision is a production-quality Computer Vision system that automatically detects sports scoreboards in broadcast video, extracts structured scoring data via Google Gemini Vision AI, stabilizes readings across frames using temporal consensus, and presents results through a professional analytics dashboard.
+Universal Scoreboard Extractor is a production-quality Computer Vision system that automatically detects sports scoreboards in broadcast video, extracts structured scoring data via Google Gemini Vision AI, stabilizes readings across frames using temporal consensus, and presents results through a professional analytics dashboard.nalytics dashboard.
 
 **Candidate Name: Prish**
 
@@ -381,6 +381,3 @@ Remove-Item -Path "cache\*.json" -Force
 
 ---
 
-## License
-
-MIT License
