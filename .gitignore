@@ -1,0 +1,80 @@
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+.venv312/
+venv/
+env/
+ENV/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── API keys / secrets ────────────────────────────────────────────────────────
+.env
+.env.*
+secrets.yaml
+secrets.json
+
+# ── Project-specific ──────────────────────────────────────────────────────────
+# Cache (pHash → JSON store — large and machine-specific)
+cache/
+
+# Debug crops saved during pipeline runs
+cache/debug_crops/
+
+# Video files (too large for git)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+
+# YOLO weights (downloaded automatically on first run)
+*.pt
+*.onnx
+
+# Pipeline output
+results/
+output/
+
+# Test outputs generated during development
+test_output.xlsx
+test_output.pdf
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
